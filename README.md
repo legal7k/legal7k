@@ -1,4 +1,6 @@
-I build vehicle mods for story mode, including [QuickRadio](https://github.com/legal7k/QuickRadio) and [CyberSpeedometer](https://github.com/legal7k/CyberSpeedometer).
+I build mods for games, thats it.
+
+[QuickRadio](https://github.com/legal7k/QuickRadio) [CyberSpeedometer](https://github.com/legal7k/CyberSpeedometer).
 
 ## Support my work
 
